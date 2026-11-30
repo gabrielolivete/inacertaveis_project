@@ -44,43 +44,43 @@
       "jogos": [
         {
           "time1": "src/img/escudos/vitoria.png",
-          "placar": "",
+          "placar": "3 x 1",
           "time2": "src/img/escudos/santos.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 3,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/coritiba.png",
-          "placar": "",
+          "placar": "2 x 1",
           "time2": "src/img/escudos/flamengo.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 1,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/internacional.png",
-          "placar": "",
+          "placar": "1 x 1",
           "time2": "src/img/escudos/bragantino.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 1,
           "coringa": false
         }
       ],
       "eventos": [
         {
-          "texto": "⚽ ",
+          "texto": "⚽  Pedro rocha (Coritiba)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🟨 ",
+          "texto": "🟨  Neymar (Santos)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🫂 ",
-          "acertou": false,
+          "texto": "🫂  Josué (Coritiba)",
+          "acertou": true,
           "coringa": false
         }
       ]
@@ -89,15 +89,15 @@
       "nome": "GABS",
       "avatar": "src/img/avatares/gabe.png",
       "avatarHead": "src/img/avatares/gabehead.png",
-      "cartaAtiva": "",
+      "cartaAtiva": "ESCUDO / DOBRO METADE - JOGO 3",
       "cartas": [
         {
           "img": "src/img/cartas/dobrometade.png",
-          "usada": false
+          "usada": true
         },
         {
           "img": "src/img/cartas/escudo.png",
-          "usada": false
+          "usada": true
         },
         {
           "img": "src/img/cartas/grego.png",
@@ -127,7 +127,7 @@
       "jogos": [
         {
           "time1": "src/img/escudos/vitoria.png",
-          "placar": "",
+          "placar": "2 x 2",
           "time2": "src/img/escudos/santos.png",
           "acertou": false,
           "diferencaGols": 0,
@@ -135,7 +135,7 @@
         },
         {
           "time1": "src/img/escudos/coritiba.png",
-          "placar": "",
+          "placar": "1 x 0",
           "time2": "src/img/escudos/flamengo.png",
           "acertou": false,
           "diferencaGols": 0,
@@ -143,7 +143,7 @@
         },
         {
           "time1": "src/img/escudos/internacional.png",
-          "placar": "",
+          "placar": "0 x 2",
           "time2": "src/img/escudos/bragantino.png",
           "acertou": false,
           "diferencaGols": 0,
@@ -152,17 +152,17 @@
       ],
       "eventos": [
         {
-          "texto": "⚽ ",
+          "texto": "⚽  Pedro Rocha (Coritiba)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🟨 ",
+          "texto": "🟨  Sebas Gomez (Coritiba)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🫂 ",
+          "texto": "🫂  Josué (Coritiba)",
           "acertou": false,
           "coringa": false
         }
@@ -210,42 +210,42 @@
       "jogos": [
         {
           "time1": "src/img/escudos/vitoria.png",
-          "placar": "",
+          "placar": "0 x 2",
           "time2": "src/img/escudos/santos.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 3,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/coritiba.png",
-          "placar": "",
+          "placar": "1 x 2",
           "time2": "src/img/escudos/flamengo.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 1,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/internacional.png",
-          "placar": "",
+          "placar": "1 x 1",
           "time2": "src/img/escudos/bragantino.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 1,
           "coringa": false
         }
       ],
       "eventos": [
         {
-          "texto": "⚽ ",
+          "texto": "⚽  Gabigol (Santos)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🟨 ",
+          "texto": "🟨  Nicolas Fonseca (Coritiba)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🫂 ",
+          "texto": "🫂  Alan Patrick (Internacional)",
           "acertou": false,
           "coringa": false
         }
@@ -293,43 +293,43 @@
       "jogos": [
         {
           "time1": "src/img/escudos/vitoria.png",
-          "placar": "",
+          "placar": "1 x 2",
           "time2": "src/img/escudos/santos.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 3,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/coritiba.png",
-          "placar": "",
+          "placar": "1 x 0",
           "time2": "src/img/escudos/flamengo.png",
           "acertou": false,
-          "diferencaGols": 0,
+          "diferencaGols": 3,
           "coringa": false
         },
         {
           "time1": "src/img/escudos/internacional.png",
-          "placar": "",
+          "placar": "1 x 0",
           "time2": "src/img/escudos/bragantino.png",
-          "acertou": false,
+          "acertou": true,
           "diferencaGols": 0,
           "coringa": false
         }
       ],
       "eventos": [
         {
-          "texto": "⚽ ",
+          "texto": "⚽  Pedro Rocha (Coritiba)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🟨 ",
+          "texto": "🟨  Rodrigo Villagra (Internacional)",
           "acertou": false,
           "coringa": false
         },
         {
-          "texto": "🫂 ",
-          "acertou": false,
+          "texto": "🫂  Josué (Coritiba)",
+          "acertou": true,
           "coringa": false
         }
       ]
