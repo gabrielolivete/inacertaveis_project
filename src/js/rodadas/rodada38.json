@@ -52,7 +52,7 @@
                 },
                 {
                     "time1": "src/img/escudos/cruzeiro.png",
-                    "placar": "3 x 0",
+                    "placar": "2 x 1",
                     "time2": "src/img/escudos/internacional.png",
                     "acertou": false,
                     "diferencaGols": 0,
@@ -130,15 +130,15 @@
                     "placar": "3 x 1",
                     "time2": "src/img/escudos/vitoria.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 1,
                     "coringa": false
                 },
                 {
                     "time1": "src/img/escudos/cruzeiro.png",
-                    "placar": "2 x 0",
+                    "placar": "1 x 1",
                     "time2": "src/img/escudos/internacional.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 3,
                     "coringa": false
                 },
                 {
@@ -146,14 +146,14 @@
                     "placar": "1 x 2",
                     "time2": "src/img/escudos/mirassol.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 2,
                     "coringa": false
                 }
             ],
             "eventos": [
                 {
-                    "texto": "⚽  Kayo Jorge (Cruzeiro)",
-                    "acertou": false,
+                    "texto": "⚽  Kaio Jorge (Cruzeiro)",
+                    "acertou": true,
                     "coringa": false
                 },
                 {
@@ -213,15 +213,15 @@
                     "placar": "2 x 0",
                     "time2": "src/img/escudos/vitoria.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 1,
                     "coringa": false
                 },
                 {
                     "time1": "src/img/escudos/cruzeiro.png",
-                    "placar": "2 x 1",
+                    "placar": "1 x 1",
                     "time2": "src/img/escudos/internacional.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 3,
                     "coringa": false
                 },
                 {
@@ -229,14 +229,14 @@
                     "placar": "1 x 1",
                     "time2": "src/img/escudos/mirassol.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 1,
                     "coringa": false
                 }
             ],
             "eventos": [
                 {
                     "texto": "⚽  Kaio jorge (Cruzeiro)",
-                    "acertou": false,
+                    "acertou": true,
                     "coringa": false
                 },
                 {
@@ -296,7 +296,7 @@
                     "placar": "2 x 0",
                     "time2": "src/img/escudos/vitoria.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 1,
                     "coringa": false
                 },
                 {
@@ -304,7 +304,7 @@
                     "placar": "2 x 0",
                     "time2": "src/img/escudos/internacional.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 3,
                     "coringa": false
                 },
                 {
@@ -312,7 +312,7 @@
                     "placar": "1 x 1",
                     "time2": "src/img/escudos/mirassol.png",
                     "acertou": false,
-                    "diferencaGols": 0,
+                    "diferencaGols": 1,
                     "coringa": false
                 }
             ],
